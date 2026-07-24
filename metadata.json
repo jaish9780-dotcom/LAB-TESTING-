@@ -1,0 +1,6 @@
+{
+  "name": "Civil Engineering Lab Tests & Report Calculator",
+  "description": "Comprehensive suite for civil engineering laboratory testing covering Geotechnical, Concrete, Transportation, Aggregates & Environmental labs with step-by-step procedures, equipment lists, interactive automatic calculations, charts, and exportable lab reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
